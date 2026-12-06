@@ -3,6 +3,8 @@
 Copies the pre-rendered entry.png (1024x1024, drawn by render.py from
 audited news data of 7 December 2026) to the output directory.
 Python 3, standard library only, no network, deterministic.
+The PNG is committed in the repository, so the run is byte-identical
+every time.
 """
 
 import os
